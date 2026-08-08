@@ -20,5 +20,9 @@ Aa
 
 Can we meet tomorrow
 >>>>>>> feature
+<<<<<<< HEAD
 Everybody move fast
 
+=======
+Hi to my friends
+>>>>>>> feature
