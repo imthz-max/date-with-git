@@ -1,3 +1,17 @@
+<<<<<<< HEAD
 hi every one
 Hi imthiyas
  
+=======
+hi every one 
+Js
+S
+
+S
+A
+
+
+G
+G
+Aa
+>>>>>>> feature
